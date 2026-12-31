@@ -1,0 +1,6 @@
+// So sức từng kỹ năng ở từng cấp: cho mang đúng một kỹ năng, đánh 120 giây với quái màn 10 trâu gấp 3, xem kỹ năng thêm bao nhiêu sát thương so với kiếm thường.
+// Dùng: node kiem-tra/ky-nang.mjs
+import fs from 'fs'; import './luat.mjs'; import { dungMan, battleCfg } from '../js/man.js'; import { createSim } from '../js/sim.js';
+const G = new URL('../du-lieu/', import.meta.url), doc = f => JSON.parse(fs.readFileSync(new URL(f, G))), { mobs, man } = dungMan(doc('quai.json'), [doc('man/chuong-1.json')], doc('luat-man.json')), tu = { step: 0, up: { tam: 0, kiem: 0, ho: 0 } };
+const do_ = (k, lv) => { let tong = 0; for (let sd = 1; sd <= 6; sd++) { const c = battleCfg({ ...man[9], mau: 3 }, mobs, tu), g = createSim(sd, 'van', { ...c, picks: 0, exp: () => Infinity, gate: { hp: 1e9 } }); if (k) g.s.lv[k] = lv; for (let i = 0; i < 7200; i++) { g.tick(); for (const e of g.drain()) if (e.k === 'hit') tong += e.n; } } return tong / 6; };
+const goc = do_(); console.log('kiếm thường', Math.round(goc)); for (const k of ['phan', 'lien', 'loi', 'suong', 'luan', 'atk', 'rate']) console.log(k.padEnd(6), [1, 2, 3, 4, 5, 6].map(l => ('+' + Math.round((do_(k, l) / goc - 1) * 100) + '%').padStart(6)).join(''));

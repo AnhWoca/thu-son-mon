@@ -1,0 +1,13 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Vẽ trang bị</title><script type="importmap">{"imports":{"three":"../js/lib/three.module.js"}}</script>
+<script type="module">
+// Chụp phi kiếm và pháp bảo từ đúng mô hình trong game thành ảnh nhỏ cho bảng trang bị. Xem ve-trang-bi.mjs.
+import * as THREE from 'three'; import { createSword } from '../js/sword.js'; import { taoBao } from '../js/phap-bao.js'; import { LOOKS } from '../js/look.js'; import { kiemCua } from '../js/ngoai-hinh.js'; import { KIEM, BAO } from '../js/tran-so-lieu.js';
+const W = 144, H = 168, N = 3, R = new THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true }); R.setClearColor(0, 0); R.setSize(W * N, H * N, false);
+const S = new THREE.Scene(), k = new THREE.DirectionalLight('#fff1de', 2.4); k.position.set(-2.6, 5, 5); S.add(k, new THREE.HemisphereLight('#eef4ff', '#8a98c8', 1));
+{ const e = new THREE.Scene(), box = (w, h, x, y, z, c, q) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(q), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); e.add(m); }; e.add(new THREE.Mesh(new THREE.SphereGeometry(20, 24, 16), new THREE.MeshBasicMaterial({ color: '#7f93b5', side: THREE.BackSide }))); box(7, 5, -5, 8, 5, '#fff6e8', 6); box(5, 9, 7, 5, 8, '#e8f2ff', 4); S.environment = new THREE.PMREMGenerator(R).fromScene(e, .02).texture; S.environmentIntensity = .7; }
+const cam = new THREE.OrthographicCamera(-.6, .6, .7, -.7, .1, 20); cam.position.z = 5;
+window.ds = ['van', 'lan', ...Object.keys(KIEM).filter(q => q !== 'goc'), ...Object.keys(BAO)];
+window.ve = ma => { const g = new THREE.Group(); if (BAO[ma]) { const o = taoBao(ma); o.rotation.set(.35, .45, 0); g.add(o); } else { const who = LOOKS[ma] ? ma : 'van', s = createSword({ ...LOOKS[who], sword: kiemCua(who, ma) }), q = new THREE.Group(); s.scale.set(1.9, 1, 1.6); s.position.y = -.32; q.add(s); q.rotation.z = -.42; g.add(q); }
+  const b = new THREE.Box3().setFromObject(g), c = b.getCenter(new THREE.Vector3()), z = b.getSize(new THREE.Vector3()); g.position.sub(c); const f = new THREE.Group(); f.add(g); f.scale.setScalar(Math.min(1.14 / z.x, 1.34 / z.y)); S.add(f); R.render(S, cam); S.remove(f);
+  const o = document.createElement('canvas'); o.width = W; o.height = H; const x = o.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(R.domElement, 0, 0, W, H); return o.toDataURL('image/webp', .9); };
+</script>

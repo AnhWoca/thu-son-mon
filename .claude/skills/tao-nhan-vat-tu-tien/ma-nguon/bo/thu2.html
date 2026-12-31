@@ -1,0 +1,6 @@
+<script type="importmap">{"imports":{"three":"/three/three.module.js"}}</script><script type="module">
+import * as T from 'three';import {taoDongTac} from '/dong-tac.js';
+const q=new URLSearchParams(location.search),d=q.get('d'),M=await import("/ra/nguoi.js"),R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});document.body.append(R.domElement);
+R.toneMapping=T.LinearToneMapping;const S=new T.Scene();S.background=new T.Color('#c6c9d0');const n=await M.taoNguoi({gioi:d==="nu"?"lan":"van",mauToc:M.MAU_TOC.bac,da:M.DA.su,an:{kieu:"tan-nguyet",mau:"lam"},mat:{cuoi:80},kiem:false},taoDongTac());S.add(n.group);n.group.scale.setScalar(1.62);
+const C=new T.PerspectiveCamera(20,1,.1,100);let t=0;window.n=n;window.M=M;window.C=C;window.run=s=>{for(let i=0;i<s*30;i++){t+=1/30;n.update(1/30,t)}};
+window.shot=(deg,y,high,up=0,w=600,h=800,fov=20)=>{R.setSize(w,h,false);C.fov=fov;C.aspect=w/h;const a=deg*Math.PI/180,f=high/2/Math.tan(fov*Math.PI/360);C.position.set(Math.sin(a)*Math.cos(up)*f,y+Math.sin(up)*f,Math.cos(a)*Math.cos(up)*f);C.lookAt(0,y,0);C.updateProjectionMatrix();C.updateMatrixWorld();n.update(.0001,t);n.truocVe(C,.0001);R.render(S,C);return R.domElement.toDataURL('image/jpeg',.93)};window.ok=1</script>

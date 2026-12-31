@@ -1,0 +1,20 @@
+{
+ "ghiChu": "Luật chung cho mọi màn. Số là đề xuất, chưa thử bằng máy tự chơi trừ màn 10.",
+ "sao": [
+  { "sao": 3, "congTu": 0.7 },
+  { "sao": 2, "congTu": 0.35 },
+  { "sao": 1, "congTu": 0 }
+ ],
+ "toiDaLoaiQuaiMoiMan": 5,
+ "toiDaQuaiCungLuc": 60,
+ "tinhAnh": { "ghiChu": "Mã quái có dấu + ở cuối (vd \"lang+\") là bản tinh anh của quái đó.", "hp": 6, "giap": 1.5, "coLon": 1.4, "exp": 5, "dmg": 1.5 },
+ "trumMan": { "ghiChu": "Mã quái có dấu * ở cuối (vd \"lang*\") là trùm màn mang hình quái đó. Máu = hp x mauTrum của màn. coLon theo hình của loài, chieu là các đòn theo loài: [từ mức máu, [đòn]].", "hp": 2400, "giap": 8, "spd": 1.3,
+  "coLon": { "lang": 2.5, "buc": 2.9, "thach": 1.9, "vuong": 0.9, "tieu": 2.2, "tre": 2, "ngu": 3.4, "ong": 3, "dieu": 2, "quy": 1.7, "mi": 2.3, "cau": 2.2, "tranh": 2.5, "khoi": 2.2 },
+  "chieu": {
+   "lang": [[1, ["lao"]], [0.5, ["lao", "goi"]]], "buc": [[1, ["goi", "mua"]], [0.5, ["lao", "mua"]]], "tieu": [[1, ["lao"]], [0.5, ["lao", "goi", "lao"]]], "thach": [[1, ["mua"]], [0.5, ["vong", "mua"]]],
+   "tre": [[1, ["mua"]], [0.5, ["mua", "lao"]]], "ngu": [[1, ["goi", "mua"]], [0.5, ["goi", "lao"]]], "ong": [[1, ["lao", "goi"]], [0.5, ["goi", "mua"]]], "dieu": [[1, ["lao", "mua"]], [0.5, ["lao", "lao", "goi"]]],
+   "quy": [[1, ["mua", "vong"]], [0.5, ["vong", "lao"]]], "mi": [[1, ["goi", "lao"]], [0.5, ["lao", "vong"]]], "cau": [[1, ["donTho"]], [0.5, ["donTho", "lao"]]], "tranh": [[1, ["goi", "vong"]], [0.5, ["vong", "lao"]]], "khoi": [[1, ["goi", "vong"]], [0.5, ["vong", "mua"]]]
+  } },
+ "moTaChon": "Số lần chọn thẻ mong muốn trong màn. Ngưỡng lên cấp = tổng kinh nghiệm của màn chia đều cho số lần chọn.",
+ "moTaMau": "Máu quái thường = hp gốc x mau x (1 + tang x (số đợt - 1))."
+}

@@ -1,0 +1,11 @@
+node_modules/
+out/
+/bo/nam/
+/bo/nu/
+/bo/ra/
+/bo/anh/
+/bo/*.jpg
+/bo/ao.ts
+/bo/duoi.ts
+/bo/va_bo.py
+/nhe/nhe-toc.mjs

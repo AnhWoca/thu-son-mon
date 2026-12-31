@@ -1,0 +1,11 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Vẽ trang phục</title><script type="importmap">{"imports":{"three":"../js/lib/three.module.js"}}</script>
+<script type="module">
+// Chụp từng bộ trang phục trên người Nam và Nữ thành ảnh nhỏ cho bảng trang phục và màn quay. Xem ve-trang-phuc.mjs.
+import * as THREE from 'three'; import { napNguoi } from '../js/nguoi-moi.js'; import { AO } from '../js/ngoai-hinh.js';
+const W = 180, H = 240, N = 2, R = new THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true }); R.setClearColor(0, 0); R.setSize(W * N, H * N, false);
+const S = new THREE.Scene(), k = new THREE.DirectionalLight('#fff1de', 2.35); k.position.set(-2.6, 5.2, 4.2); S.add(k, new THREE.HemisphereLight('#dfeaff', '#8a98d8', .7));
+const nguoi = { van: await napNguoi('van'), lan: await napNguoi('lan') }, cam = new THREE.PerspectiveCamera(24, W / H, 1, 40); let cu = null; window.ds = Object.keys(AO);
+window.ve = (who, ao, goc = .3, cao = .06) => { const khoa = who + ao, h = nguoi[who]; if (cu !== khoa) { S.remove(nguoi.van.group, nguoi.lan.group); S.add(h.group); h.mac({ dien: { [who]: { ao } }, mat: {} }); for (let i = 0; i < 30; i++) h.update(.05, 1 + i * .05); cu = khoa; }
+  const d = 7.6, y = 1.32; cam.position.set(Math.sin(goc) * d * Math.cos(cao), y + Math.sin(cao) * d, Math.cos(goc) * d * Math.cos(cao)); cam.lookAt(0, y, 0); cam.updateMatrixWorld(); h.truocVe(cam, .016); R.render(S, cam);
+  const o = document.createElement('canvas'); o.width = W; o.height = H; const x = o.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(R.domElement, 0, 0, W, H); return o.toDataURL('image/webp', .88); };
+</script>

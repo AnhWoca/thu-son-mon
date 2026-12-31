@@ -1,0 +1,21 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Vẽ thần thú</title><script type="importmap">{"imports":{"three":"../js/lib/three.module.js"}}</script>
+<script type="module">
+// Chụp thần thú từ mô hình 3D: ảnh nhìn trước cho sảnh và bảng chọn, dải khung hình nhìn từ trên cho trận. Xem ve-than-thu.mjs.
+import * as THREE from 'three'; import { taoThuBay } from '../js/mau-thu-bay.js'; import { DAI_THU, KHUNG_THU, THU_HINH } from '../js/than-thu.js';
+const R = new THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true }); R.setClearColor(0, 0);
+const S = new THREE.Scene(), k = new THREE.DirectionalLight('#fff1de', 2.5); k.position.set(-2.6, 5.2, -2); const k2 = new THREE.DirectionalLight('#e4f0ff', 1.3); k2.position.set(2.5, 6, 5); S.add(k, k2, new THREE.HemisphereLight('#eef4ff', '#8a98c8', 1));
+{ const e = new THREE.Scene(), box = (w, h, x, y, z, c, q) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(q), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); e.add(m); }; e.add(new THREE.Mesh(new THREE.SphereGeometry(20, 24, 16), new THREE.MeshBasicMaterial({ color: '#7f93b5', side: THREE.BackSide }))); box(7, 5, -5, 8, 5, '#fff6e8', 7); box(5, 9, 7, 5, 8, '#e8f2ff', 5); box(8, 5, 0, 6, -9, '#ffe2c4', 5); S.environment = new THREE.PMREMGenerator(R).fromScene(e, .02).texture; S.environmentIntensity = .75; }
+const cung = (to, w, h, q = .9) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; to(x); return c.toDataURL('image/webp', q); };
+window.ve = ma => { const o3 = taoThuBay(ma), ra = {}, P = new THREE.Vector3(); S.add(o3.group); let t = 0; const L = o3.dai;
+  // ảnh nhìn chéo từ trước cho bảng chọn: con vật bay ngang, đầu quay về người xem
+  k.position.set(-2.6, 5.2, 4.2); const bay = (n, f) => { for (let i = 0; i < n; i++) { t += 1 / 60; o3.bay(f(P, t), 1 / 60, 512); } }; bay(130, (p, t) => p.set(-t * .5, .1 * Math.sin(t * 2.6), 1.5 * Math.sin(t * .62)));
+  const hop = new THREE.Vector3(P.x + L * .3, P.y, P.z - L * .12), cam = new THREE.PerspectiveCamera(24, 1, .1, 50); cam.position.set(hop.x - L * 2.1, hop.y + L * 1, hop.z + L * 3); cam.lookAt(hop); R.setSize(1536, 1536, false); R.render(S, cam);
+  // cắt vuông sát con vật, bỏ qua hạt sáng nhỏ bay xa
+  { const N = 192, c = document.createElement('canvas'); c.width = c.height = N; const x = c.getContext('2d'); x.drawImage(R.domElement, 0, 0, N, N); const d = x.getImageData(0, 0, N, N).data; let sx = 0, sn = 0, x0 = N, y0 = N, x1 = 0, y1 = 0; for (let y = 1; y < N - 1; y++) for (let q = 1; q < N - 1; q++) { let n = 0; for (const [a, b] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) n += d[((y + b) * N + q + a) * 4 + 3] > 130; if (n === 5) { sx += q; sn++; x0 = Math.min(x0, q); x1 = Math.max(x1, q); y0 = Math.min(y0, y); y1 = Math.max(y1, y); } }
+    const hep = ma === 'ho' || ma === 'long' ? 1 : .6 /* con có cánh thì cắt bớt đầu cánh cho thân to */, w = (Math.max((x1 - x0) * hep, y1 - y0) + 6) * 8, X = (hep < 1 ? sx / sn * 2 : x0 + x1 + 1) * 4 - w / 2, Y = (y0 + y1 + 1) * 4 - w / 2; ra.anh = cung(g => g.drawImage(R.domElement, X, Y, w, w, 0, 0, 512, 512), 512, 512); }
+  // dải khung nhìn từ trên, con vật bay lên phía quái: dùng làm bóng lướt trong chiêu
+  k.position.set(-2.6, 5.2, -2); const D = DAI_THU, a = 55 * Math.PI / 180, o = new THREE.OrthographicCamera(-D.rong / 2, D.rong / 2, D.rong / 2, -D.rong / 2, .1, 60); R.setSize(D.o * 2, D.o * 2, false); let z = 0; const len = (p) => p.set(.16 * Math.sin(z * 1.8), 0, z -= 1.6 / 60); o3.dat(new THREE.Vector3());
+  ra.tran = cung(x => ['nghi', 'chieu'].forEach((kieu, hang) => { bay(150, len); const dai = kieu === 'chieu' ? 1.1 : KHUNG_THU.nghi.dai; for (let i = 0; i < D.cot; i++) { o3.chieu(kieu === 'chieu' ? Math.sin(i / 11 * Math.PI) : 0); bay(Math.round(dai / D.cot * 60), len); const c = z + L * .42; o.position.set(0, Math.sin(a) * 20, c + Math.cos(a) * 20); o.lookAt(0, 0, c); R.render(S, o); x.drawImage(R.domElement, i * D.o, hang * D.o, D.o, D.o); } }), D.o * D.cot, D.o * 2, .8);
+  S.remove(o3.group); o3.bo(); return ra; };
+window.ds = Object.keys(THU_HINH);
+</script>

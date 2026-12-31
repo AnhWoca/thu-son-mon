@@ -1,0 +1,57 @@
+# Kiểm tra tự động mỗi lần đổi game. Giải thích từng phần ở game/kiem-tra/README.md
+name: Kiểm tra game
+on:
+  push: { branches: [main], paths: ['game/**', '.github/workflows/kiem-tra.yml'] }
+  pull_request: { paths: ['game/**', '.github/workflows/kiem-tra.yml'] }
+  workflow_dispatch:
+    inputs:
+      may_mac: { description: 'Chạy thêm Safari trên máy Mac (tốn gấp 10 lần phút miễn phí)', type: boolean, default: false }
+permissions: { contents: read }
+concurrency: { group: 'kiem-tra-${{ github.ref }}', cancel-in-progress: true }
+defaults: { run: { working-directory: game } }
+jobs:
+  luat-va-so-lieu:
+    name: Luật trận, bản lưu, số liệu
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test kiem-tra/*.test.mjs
+      - if: ${{ !cancelled() }}
+        run: node kiem-tra/kich-ban.mjs && node kiem-tra/chu.mjs
+      - if: ${{ !cancelled() }}
+        name: Bảng thắng thua từng màn
+        shell: bash
+        run: |
+          set -o pipefail
+          { echo '### Máy tự chơi thử'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          node kiem-tra/can-bang.mjs --tran 20 | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+  trinh-duyet:
+    name: Mở game và so các trình duyệt
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd .. && npm install --no-save --no-package-lock playwright@1.63 && npx playwright install --with-deps chromium firefox webkit
+      - run: node kiem-tra/doi-chieu.mjs --lo chromium,firefox,webkit --tran 60 --chat
+      - if: ${{ !cancelled() }}
+        run: node kiem-tra/trinh-duyet.mjs --lo chromium --anh "$RUNNER_TEMP"
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with: { name: anh-chup, path: '${{ runner.temp }}/*.png', retention-days: 7, if-no-files-found: ignore }
+  safari-mac:
+    name: Safari trên máy Mac
+    if: ${{ inputs.may_mac }}
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd .. && npm install --no-save --no-package-lock playwright@1.63 && npx playwright install webkit
+      - run: node kiem-tra/doi-chieu.mjs --lo webkit --tran 240

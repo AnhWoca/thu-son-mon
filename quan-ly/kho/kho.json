@@ -1,0 +1,434 @@
+[
+ {
+  "id": "kn-phan",
+  "ban": 5,
+  "trangThai": "duyet",
+  "ta": "Mỗi lần xuất kiếm phóng cả đợt phi kiếm, xoè ra hai bên như bông hoa rồi khép lại, tự tìm quái.",
+  "cap": [
+   "Bạc ngọc: 2 phi kiếm",
+   "Xanh: 4 phi kiếm",
+   "Tím: 6 phi kiếm, mỗi kiếm hai vệt",
+   "Vàng: 8 phi kiếm, rơi bụi vàng, có trận tròn dưới chân",
+   "Cam: 10 phi kiếm, đốc hồng ngọc",
+   "Thức tỉnh: 14 thần kiếm phát hào quang, giữa là thanh kiếm lớn bạn đang cưỡi"
+  ],
+  "doi": "Mới: kiếm bay so le chứ không thành một hàng, vệt sáng có lõi trắng, kiếm lớn to và rực hơn. Số kiếm và sát thương giữ nguyên.",
+  "hinh": [
+   "kho/hinh/kn-phan-5.jpg"
+  ]
+ },
+ {
+  "id": "kn-loi",
+  "ban": 3,
+  "trangThai": "duyet",
+  "ta": "Lá bùa vàng dán lên quái, sét giáng từ trời xuống rồi nhảy sang những con đứng gần.",
+  "cap": [
+   "1 cột sét",
+   "2 cột sét",
+   "2 cột, nhảy sang 3 con",
+   "3 cột sét",
+   "4 cột sét",
+   "Thức tỉnh: 5 cột sét, nhảy sang 4 con"
+  ],
+  "doi": "Lên cấp thì thêm cột sét ở chỗ khác. Quái trúng sét đứng khựng nửa giây."
+ },
+ {
+  "id": "kn-lien",
+  "ban": 3,
+  "trangThai": "duyet",
+  "ta": "Kiếm đâm lên từ đất thành đoá sen, khép vào chém liên tục đám quái bên trong.",
+  "cap": [
+   "1 bông sen nhỏ",
+   "1 bông to hơn",
+   "2 bông ở hai đám quái",
+   "2 bông to hơn",
+   "3 bông",
+   "Thức tỉnh: 3 bông khổng lồ, nổ khi tàn"
+  ],
+  "doi": "Lên cấp thì mọc thêm bông ở đám khác, nhìn khác ngay."
+ },
+ {
+  "id": "kn-suong",
+  "ban": 4,
+  "trangThai": "duyet",
+  "ta": "Kiếm băng cắm xuống, hoa tuyết nở trên đất, gai băng mọc lên quanh đó làm quái chậm lại.",
+  "cap": [
+   "1 chỗ băng nhỏ",
+   "1 chỗ băng rộng hơn",
+   "2 chỗ băng",
+   "2 chỗ, quái bị đông cứng",
+   "3 chỗ băng",
+   "Thức tỉnh: 3 chỗ băng lớn, đông cứng 1,3 giây"
+  ],
+  "doi": "Lên cấp thì thêm chỗ băng."
+ },
+ {
+  "id": "kn-luan",
+  "ban": 4,
+  "trangThai": "duyet",
+  "ta": "Mỗi phi kiếm tự lượn một đường riêng khắp sân, chém mọi con trên đường, rồi về Kỷ Vân Hành nghỉ 1 đến 2 giây và bay tiếp.",
+  "cap": [
+   "1 phi kiếm",
+   "2 phi kiếm",
+   "3 phi kiếm",
+   "4 phi kiếm",
+   "5 phi kiếm",
+   "Thức tỉnh: 8 phi kiếm, nghỉ rất ngắn"
+  ],
+  "doi": "Kiếm bay ngẫu nhiên và tách rời từng thanh, theo hình bạn vẽ."
+ },
+ {
+  "id": "kn-chung",
+  "ban": 4,
+  "trangThai": "duyet",
+  "ta": "Chuông vàng từ trời chụp xuống bầy quái đông nhất, nhốt chúng lại rồi ngân từng hồi gây sát thương.",
+  "cap": [
+   "1 chuông nhỏ, nhốt 1,2 giây, ngân 1 hồi",
+   "Chuông to hơn, nhốt 1,4 giây",
+   "Chuông lớn, ngân 2 hồi",
+   "2 chuông vào hai bầy",
+   "2 chuông lớn, ngân 3 hồi",
+   "Thức tỉnh: 3 chuông, nhốt 2,6 giây, ngân 4 hồi"
+  ],
+  "doi": "Chuông chụp lên bầy quái to nhất, không còn úp ở cổng."
+ },
+ {
+  "id": "kn-hoi",
+  "ban": 6,
+  "trangThai": "duyet",
+  "ta": "Ôn Mộc Khê đưa linh khí xanh lá dâng dọc bức tường, hồi cổng theo máu của chính mình. Cổng dưới 40% thì hồi gấp đôi. Mỗi lần hồi, dây leo mọc từ đất lên quấn chân quái.",
+  "cap": [
+   "Hồi 6% máu người hồi, dây leo quấn 1 đám quái",
+   "Hồi 6,5%, dây leo quấn 1 đám quái",
+   "Hồi 7%, dây leo quấn 2 đám quái",
+   "Hồi 7,6%, dây leo quấn 2 đám quái",
+   "Hồi 8,2%, dây leo quấn 3 đám quái",
+   "Thức tỉnh: hồi 10%, cổng vỡ thì dựng lại một lần, dây leo quấn 4 đám quái"
+  ],
+  "doi": "Rễ cây đổi thành dây leo mọc từ đất, quấn quanh từng con quái. Dấu cộng nhỏ đi một nửa, xen thêm dấu cộng nhỏ hơn. Phạm vi nhỏ đi 30%."
+ },
+ {
+  "id": "kn-anh",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Bí tịch chính. Mỗi lần xuất kiếm phóng cả đàn bóng kiếm nhỏ, dọn đám đông nhanh nhưng đánh trùm yếu hơn.",
+  "doi": "Kiểu đánh mới, chưa có bản trước."
+ },
+ {
+  "id": "kn-doc",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Bí tịch chính. Phóng một đại kiếm chậm mà nặng, đâm xuyên qua nhiều quái và đánh trùm mạnh hơn.",
+  "doi": "Kiểu đánh mới, chưa có bản trước."
+ },
+ {
+  "id": "kn-moc",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Lỗ Thanh Mộc thả mộc nhân đứng chắn đường. Quái phải dừng lại đánh mộc nhân trước, mộc nhân vỡ thì nổ và đẩy quái lùi."
+ },
+ {
+  "id": "kn-muc",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tần Mặc Ngôn vẽ vũng mực xuống đất. Quái giẫm vào thì mọi đòn đánh trúng đều đau hơn."
+ },
+ {
+  "id": "kn-phong",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Phó Thanh Lam quạt gió cuốn quái dồn về một chỗ cho cả đội đánh. Trùm không bị cuốn."
+ },
+ {
+  "id": "kn-cam",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Khúc Tĩnh Vi gảy đàn, cả đội đánh nhanh hơn trong vài giây, tiếng đàn chấn thương đám quái."
+ },
+ {
+  "id": "kn-cung",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Hình Truy Vân bắn tên xuyên thẳng qua cả hàng quái, luôn nhắm con nhiều máu nhất."
+ },
+ {
+  "id": "kn-diep",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Thẩm Dạ Điệp thả bướm gieo độc. Quái dính độc mà chết thì độc lây sang con bên cạnh."
+ },
+ {
+  "id": "cp-chung",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Đỗ Trấn Nhạc, tự tung khi đầy mana. Một quả chuông vàng khổng lồ chụp xuống bầy đông nhất, nhốt quái lại và ngân ba hồi."
+ },
+ {
+  "id": "cp-suong",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Lạc Thanh Sương, tự tung khi đầy mana. Băng phủ phần lớn sân: quái ở đó chậm hẳn rồi đông cứng, bốn chỗ mọc cụm gai băng lớn. Trùm chỉ bị chậm."
+ },
+ {
+  "id": "cp-luan",
+  "ban": 3,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Kỷ Vân Hành, tự tung khi đầy mana. Ba lớp kiếm nhỏ nối nhau bay sát đất như dòng sông, chém và đẩy lùi mọi con trên đường đi.",
+  "doi": "Kiếm và bề ngang nhỏ đi 30%, luôn thấy quái bên dưới."
+ },
+ {
+  "id": "cp-loi",
+  "ban": 4,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Mạc Tử Diên, tự tung khi đầy mana. Một cột sét khổng lồ mở màn, mười hai cột sét to thi nhau giáng xuống, cột cuối lớn nhất.",
+  "doi": "Cột sét và phạm vi nhỏ đi 30%. Không còn mây tím."
+ },
+ {
+  "id": "cp-lien",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Hạ Bích Hà, tự tung khi đầy mana. Một đoá sen kiếm lớn nở giữa đường, chém bảy nhịp."
+ },
+ {
+  "id": "cp-hoi",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Ôn Mộc Khê, tự tung khi đầy mana. Linh khí xanh dâng lên dọc tường, hồi cổng, thêm khiên và đẩy lùi quái đang áp sát cổng."
+ },
+ {
+  "id": "cp-moc",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Lỗ Thanh Mộc, tự tung khi đầy mana. Ba mộc nhân khổng lồ dàn hàng chắn hết đường, cả quái bay cũng bị chặn."
+ },
+ {
+  "id": "cp-muc",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Tần Mặc Ngôn, tự tung khi đầy mana. Viết một chữ lớn phủ xuống sân, quái trúng thì mất giáp một lúc."
+ },
+ {
+  "id": "cp-phong",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Phó Thanh Lam, tự tung khi đầy mana. Một cơn lốc đi ngược dọc đường, tan ra thì thổi quái lùi."
+ },
+ {
+  "id": "cp-cam",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Khúc Tĩnh Vi, tự tung khi đầy mana. Người trong đội được nạp ngay nửa thanh mana và đánh nhanh hơn."
+ },
+ {
+  "id": "cp-cung",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Hình Truy Vân, tự tung khi đầy mana. Một mũi tên rất mạnh nhắm con nhiều máu nhất, con đó càng ít máu càng đau."
+ },
+ {
+  "id": "cp-diep",
+  "ban": 1,
+  "trangThai": "duyet",
+  "ta": "Tuyệt chiêu của Thẩm Dạ Điệp, tự tung khi đầy mana. Bướm phủ sân một lúc rồi mọi vết độc cùng nổ."
+ },
+ {
+  "id": "do-lieu",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước. Kiếm cưỡi, kiếm quanh người và kiếm bắn ra cùng một dáng."
+ },
+ {
+  "id": "do-ham",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước. Kiếm cưỡi, kiếm quanh người và kiếm bắn ra cùng một dáng."
+ },
+ {
+  "id": "do-kimo",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước. Kiếm cưỡi, kiếm quanh người và kiếm bắn ra cùng một dáng."
+ },
+ {
+  "id": "do-tinh",
+  "ban": 2,
+  "trangThai": "cho-duyet",
+  "doi": "Ngôi sao rơi to hơn gấp đôi và chạm đúng con quái. Thanh kiếm giữ nguyên."
+ },
+ {
+  "id": "do-holo",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước."
+ },
+ {
+  "id": "do-an",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước."
+ },
+ {
+  "id": "do-den",
+  "ban": 2,
+  "trangThai": "duyet",
+  "doi": "Món mới, chưa có bản trước."
+ },
+ {
+  "id": "quai-lang",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Sói xương xẩu, vai gồ cao, đầu chúi thấp như sắp vồ, hàm há lộ nanh, bờm gai đỏ sẫm dọc lưng.",
+  "doi": "Bỏ đầu tròn mắt tròn. Con tinh anh có thêm gai cam dài và khe lửa trên lưng. Chạy sát đất, cắn thì lùi lấy đà rồi bổ tới. Máu và sát thương giữ nguyên.",
+  "hinh": [
+   "kho/hinh/quai-lang-2.jpg"
+  ]
+ },
+ {
+  "id": "quai-buc",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Dơi quỷ sải cánh rộng, mép cánh rách, có móng ở khớp, tai nhọn như hai lưỡi dao, nhìn từ trên là chữ V.",
+  "doi": "Bỏ thân tròn màu tím phấn. Con tinh anh có sừng cam và sống lưng rực. Máu và sát thương giữ nguyên.",
+  "hinh": [
+   "kho/hinh/quai-buc-2.jpg"
+  ]
+ },
+ {
+  "id": "quai-thach",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Nhiều tảng đá đẽo ôm một lõi lửa, một tay to một tay nhỏ, đầu chìm giữa vai, phiến đá nhọn trên lưng.",
+  "doi": "Bỏ thảm rêu tròn. Con tinh anh có gai cam và khe lửa trên lưng. Máu và sát thương giữ nguyên.",
+  "hinh": [
+   "kho/hinh/quai-thach-2.jpg"
+  ]
+ },
+ {
+  "id": "quai-tieu",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Vượn núi một chân, tay dài chống đất, bờm lửa, mặt nạ xương.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-tre",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Heo rừng thân thùng, gai lông dài dựng kín lưng, bốn nanh.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-ngu",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Cá đao thân thoi, vây ngực thành cánh, đuôi hai lưỡi, hàm răng lởm chởm.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-ong",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Ong độc, bụng khoang vàng đen cong xuống, ngòi dài, hai đôi cánh.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-dieu",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Đại bàng một sừng, cánh lông như đao, mỏ móc.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-quy",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Trâu sấm một chân, vai như gò đá, sét chạy trong khe da.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-mi",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Tinh rừng khoác áo rễ và lá mục, mặt là sọ hươu, gạc cành khô, tay vuốt dài.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-cau",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Rắn uốn chữ S, mang bành, đuôi chẻ hai móc câu vểnh lên.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-tranh",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Hồn ma áo tang rách, tóc dài xoã, tay áo có vuốt, cổ mang gông xích.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "quai-khoi",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Hình nhân giấy gấp nếp, nét vẽ đỏ, tay là lưỡi giấy, bùa vàng trên trán.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "trum-1",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Sói đầu đàn, có cặp sừng cong chĩa tới trước, gai lửa và khe lửa trên lưng.",
+  "doi": "Trước đây chỉ là con sói thường phóng to. Đòn đánh và máu giữ nguyên.",
+  "hinh": [
+   "kho/hinh/trum-1-2.jpg"
+  ]
+ },
+ {
+  "id": "trum-5",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Tướng đá mặc giáp phiến, mũ trụ một sừng nguyên một sừng gãy, tay kéo lê cột đá.",
+  "doi": "Dựng hình riêng, trước đây là Thạch Quái phóng to. Khe ngực sáng rực khi sắp ra đòn. Đòn đánh và máu giữ nguyên.",
+  "hinh": [
+   "kho/hinh/trum-5-2.jpg"
+  ]
+ },
+ {
+  "id": "trum-10",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Thú vảy đen thấp dài, sừng cong tới trước, ba hàng gai lưng cao dần về vai, đuôi ba mũi quét qua lại.",
+  "doi": "Dựng lại hoàn toàn. Khe đỏ trên lưng sáng lên khi sắp lao tới. Đòn đánh và máu giữ nguyên.",
+  "hinh": [
+   "kho/hinh/trum-10-2.jpg"
+  ]
+ },
+ {
+  "id": "trum-15",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Chúa gió, mình hươu gầy, đầu chim mỏ nhọn, gạc như lưỡi liềm, cánh lông xanh.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "trum-20",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Chim quỷ chín đầu, cổ xoè như quạt, đôi cánh phủ kín đường.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "trum-25",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Trăn khổng lồ, thân cuộn quanh, cổ vươn lên, hàm há nuốt được voi.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ },
+ {
+  "id": "trum-30",
+  "ban": 2,
+  "trangThai": "duyet",
+  "ta": "Hổ dữ có cánh, răng kiếm, vằn lửa, sừng cong, gai dọc sống lưng.",
+  "doi": "Có hình riêng, trước đây mượn hình loài khác đổi màu. Máu và sát thương giữ nguyên."
+ }
+]

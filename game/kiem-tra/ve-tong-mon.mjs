@@ -1,0 +1,6 @@
+// Vẽ lại tranh nền màn Tông môn: node kiem-tra/ve-tong-mon.mjs. Cần Playwright. Ảnh ghi vào tranh/nen/tong-mon.webp.
+import fs from 'node:fs'; import http from 'node:http'; import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright'), goc = new URL('../', import.meta.url);
+const may = http.createServer((q, r) => { const f = new URL('.' + q.url.split('?')[0], goc); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': q.url.endsWith('.html') ? 'text/html' : 'text/javascript' }); r.end(fs.readFileSync(f)); }).listen(0);
+const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage(); p.on('pageerror', e => console.error(e.message)); p.on('console', m => m.type() === 'error' && console.error(m.text())); await p.goto(`http://localhost:${may.address().port}/kiem-tra/ve-tong-mon.html`); await p.waitForFunction('window.anh', null, { timeout: 120000 });
+const d = Buffer.from((await p.evaluate('anh()')).split(',')[1], 'base64'); fs.writeFileSync(new URL('tranh/nen/tong-mon.webp', goc), d); console.log(Math.round(d.length / 1024) + ' KB'); await b.close(); may.close();

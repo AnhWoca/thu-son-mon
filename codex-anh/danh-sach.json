@@ -1,0 +1,2510 @@
+[
+ {
+  "file": "the/khung-cap-4.png",
+  "ten": "Khung kỹ năng cấp 4, vàng",
+  "dot": 1,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-cap-4.md"
+ },
+ {
+  "file": "the/khung-cap-1.png",
+  "ten": "Khung kỹ năng cấp 1, xám",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-cap-1.md"
+ },
+ {
+  "file": "the/khung-cap-2.png",
+  "ten": "Khung kỹ năng cấp 2, xanh lam",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-cap-2.md"
+ },
+ {
+  "file": "the/khung-cap-3.png",
+  "ten": "Khung kỹ năng cấp 3, tím",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-cap-3.md"
+ },
+ {
+  "file": "the/khung-cap-5.png",
+  "ten": "Khung kỹ năng cấp 5, đỏ, tối đa",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-cap-5.md"
+ },
+ {
+  "file": "the/khung-thuc-tinh.png",
+  "ten": "Khung kỹ năng thức tỉnh, bảy sắc cầu vồng",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-thuc-tinh.md"
+ },
+ {
+  "file": "the/khung-linh.png",
+  "ten": "Khung thẻ phẩm Linh, dùng luôn cho thẻ phúc duyên",
+  "dot": 2,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-linh.md"
+ },
+ {
+  "file": "the/khung-tien.png",
+  "ten": "Khung thẻ phẩm Tiên",
+  "dot": 4,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-tien.md"
+ },
+ {
+  "file": "the/khung-than.png",
+  "ten": "Khung thẻ phẩm Thần",
+  "dot": 4,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/khung-than.md"
+ },
+ {
+  "file": "the/lung-the.png",
+  "ten": "Mặt lưng thẻ",
+  "dot": 4,
+  "size": [
+   704,
+   1632
+  ],
+  "transparent": true,
+  "final": [
+   528,
+   1224
+  ],
+  "request": "yeu-cau/the/lung-the.md"
+ },
+ {
+  "file": "the/hoa-tiet-tieu-de.png",
+  "ten": "Hoa tiết cạnh tiêu đề",
+  "dot": 2,
+  "size": [
+   1536,
+   512
+  ],
+  "transparent": true,
+  "final": [
+   768,
+   256
+  ],
+  "request": "yeu-cau/the/hoa-tiet-tieu-de.md"
+ },
+ {
+  "file": "the/anh-sang-the.png",
+  "ten": "Chớp sáng quanh thẻ",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/the/anh-sang-the.md"
+ },
+ {
+  "file": "the/hao-quang-thuc-tinh.png",
+  "ten": "Hào quang sau thẻ thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/the/hao-quang-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/phan.png",
+  "ten": "Phân Quang Kiếm Vũ",
+  "dot": 1,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/phan.md"
+ },
+ {
+  "file": "ky-nang/lien.png",
+  "ten": "Bích Liên Kiếm Trận",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/lien.md"
+ },
+ {
+  "file": "ky-nang/loi.png",
+  "ten": "Dẫn Lôi Phù",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/loi.md"
+ },
+ {
+  "file": "ky-nang/suong.png",
+  "ten": "Hàn Sương Kiếm Khí",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/suong.md"
+ },
+ {
+  "file": "ky-nang/luan.png",
+  "ten": "Hồi Phong Kiếm Luân",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/luan.md"
+ },
+ {
+  "file": "ky-nang/chung.png",
+  "ten": "Kim Chung Hộ Môn",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/chung.md"
+ },
+ {
+  "file": "ky-nang/atk.png",
+  "ten": "Ngưng Khí",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/atk.md"
+ },
+ {
+  "file": "ky-nang/rate.png",
+  "ten": "Kiếm Tâm",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/rate.md"
+ },
+ {
+  "file": "ky-nang/heal.png",
+  "ten": "Tu Bổ Sơn Môn",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/heal.md"
+ },
+ {
+  "file": "ky-nang/tang-phong.png",
+  "ten": "Tàng Phong",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/tang-phong.md"
+ },
+ {
+  "file": "ky-nang/song-ngu.png",
+  "ten": "Song Ngư Kiếm",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/song-ngu.md"
+ },
+ {
+  "file": "ky-nang/kiem-thac.png",
+  "ten": "Kiếm Thác",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kiem-thac.md"
+ },
+ {
+  "file": "ky-nang/loi-tri.png",
+  "ten": "Lôi Trì",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/loi-tri.md"
+ },
+ {
+  "file": "ky-nang/bang-kinh.png",
+  "ten": "Băng Kính",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/bang-kinh.md"
+ },
+ {
+  "file": "ky-nang/phong-quyen.png",
+  "ten": "Phong Quyển Tàn Vân",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/phong-quyen.md"
+ },
+ {
+  "file": "ky-nang/kim-o.png",
+  "ten": "Kim Ô Vũ Hoả",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kim-o.md"
+ },
+ {
+  "file": "ky-nang/mac-anh.png",
+  "ten": "Mặc Ảnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/mac-anh.md"
+ },
+ {
+  "file": "ky-nang/ngu-am.png",
+  "ten": "Ngũ Âm Ba",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/ngu-am.md"
+ },
+ {
+  "file": "ky-nang/linh-dang.png",
+  "ten": "Linh Đằng",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/linh-dang.md"
+ },
+ {
+  "file": "ky-nang/tinh-van.png",
+  "ten": "Tinh Vẫn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/tinh-van.md"
+ },
+ {
+  "file": "ky-nang/kiem-tam.png",
+  "ten": "Kiếm Tâm Thông Minh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kiem-tam.md"
+ },
+ {
+  "file": "ky-nang/phan-thuc-tinh.png",
+  "ten": "Phân Quang Kiếm Vũ, thức tỉnh",
+  "dot": 1,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/phan-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/lien-thuc-tinh.png",
+  "ten": "Bích Liên Kiếm Trận, thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/lien-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/loi-thuc-tinh.png",
+  "ten": "Dẫn Lôi Phù, thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/loi-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/suong-thuc-tinh.png",
+  "ten": "Hàn Sương Kiếm Khí, thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/suong-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/luan-thuc-tinh.png",
+  "ten": "Hồi Phong Kiếm Luân, thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/luan-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/chung-thuc-tinh.png",
+  "ten": "Kim Chung Hộ Môn, thức tỉnh",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/chung-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/tang-phong-thuc-tinh.png",
+  "ten": "Tàng Phong, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/tang-phong-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/song-ngu-thuc-tinh.png",
+  "ten": "Song Ngư Kiếm, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/song-ngu-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/kiem-thac-thuc-tinh.png",
+  "ten": "Kiếm Thác, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kiem-thac-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/loi-tri-thuc-tinh.png",
+  "ten": "Lôi Trì, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/loi-tri-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/bang-kinh-thuc-tinh.png",
+  "ten": "Băng Kính, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/bang-kinh-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/phong-quyen-thuc-tinh.png",
+  "ten": "Phong Quyển Tàn Vân, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/phong-quyen-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/kim-o-thuc-tinh.png",
+  "ten": "Kim Ô Vũ Hoả, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kim-o-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/mac-anh-thuc-tinh.png",
+  "ten": "Mặc Ảnh, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/mac-anh-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/ngu-am-thuc-tinh.png",
+  "ten": "Ngũ Âm Ba, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/ngu-am-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/linh-dang-thuc-tinh.png",
+  "ten": "Linh Đằng, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/linh-dang-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/tinh-van-thuc-tinh.png",
+  "ten": "Tinh Vẫn, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/tinh-van-thuc-tinh.md"
+ },
+ {
+  "file": "ky-nang/kiem-tam-thuc-tinh.png",
+  "ten": "Kiếm Tâm Thông Minh, thức tỉnh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/ky-nang/kiem-tam-thuc-tinh.md"
+ },
+ {
+  "file": "chieu-cuoi/van.png",
+  "ten": "Vân Hải Trụy Kiếm",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/van.md"
+ },
+ {
+  "file": "chieu-cuoi/lan.png",
+  "ten": "Nguyệt Luân Thiên Hoa",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/lan.md"
+ },
+ {
+  "file": "chieu-cuoi/nhat-tuyen.png",
+  "ten": "Nhất Tuyến Thiên",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/nhat-tuyen.md"
+ },
+ {
+  "file": "chieu-cuoi/kiem-ha.png",
+  "ten": "Kiếm Hà",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/kiem-ha.md"
+ },
+ {
+  "file": "chieu-cuoi/phap-tuong.png",
+  "ten": "Pháp Tướng Hộ Sơn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/phap-tuong.md"
+ },
+ {
+  "file": "chieu-cuoi/tuyet-da.png",
+  "ten": "Tuyết Dạ Vô Thanh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/chieu-cuoi/tuyet-da.md"
+ },
+ {
+  "file": "phi-kiem/thanh-loan.png",
+  "ten": "Thanh Loan",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/thanh-loan.md"
+ },
+ {
+  "file": "phi-kiem/tu-vi-hoa.png",
+  "ten": "Tử Vi Hoa",
+  "dot": 2,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/tu-vi-hoa.md"
+ },
+ {
+  "file": "phi-kiem/lieu-phong.png",
+  "ten": "Liễu Phong",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/lieu-phong.md"
+ },
+ {
+  "file": "phi-kiem/han-dam.png",
+  "ten": "Hàn Đàm",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/han-dam.md"
+ },
+ {
+  "file": "phi-kiem/vong-nguyet.png",
+  "ten": "Vọng Nguyệt",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/vong-nguyet.md"
+ },
+ {
+  "file": "phi-kiem/luu-sa.png",
+  "ten": "Lưu Sa",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/luu-sa.md"
+ },
+ {
+  "file": "phi-kiem/mac-ngan.png",
+  "ten": "Mặc Ngân",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/mac-ngan.md"
+ },
+ {
+  "file": "phi-kiem/cam-tam.png",
+  "ten": "Cầm Tâm",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/cam-tam.md"
+ },
+ {
+  "file": "phi-kiem/kim-o.png",
+  "ten": "Kim Ô",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/kim-o.md"
+ },
+ {
+  "file": "phi-kiem/cuu-tiet.png",
+  "ten": "Cửu Tiết",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/cuu-tiet.md"
+ },
+ {
+  "file": "phi-kiem/loi-van.png",
+  "ten": "Lôi Văn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/loi-van.md"
+ },
+ {
+  "file": "phi-kiem/tinh-ha.png",
+  "ten": "Tinh Hà",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phi-kiem/tinh-ha.md"
+ },
+ {
+  "file": "phap-bao/ho-lo.png",
+  "ten": "Thôn Vân Hồ Lô",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/ho-lo.md"
+ },
+ {
+  "file": "phap-bao/an.png",
+  "ten": "Trấn Nhạc Ấn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/an.md"
+ },
+ {
+  "file": "phap-bao/thap.png",
+  "ten": "Lưu Ly Tháp",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/thap.md"
+ },
+ {
+  "file": "phap-bao/kinh.png",
+  "ten": "Chiếu Ảnh Kính",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/kinh.md"
+ },
+ {
+  "file": "phap-bao/phien.png",
+  "ten": "Định Phong Phiến",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/phien.md"
+ },
+ {
+  "file": "phap-bao/dang.png",
+  "ten": "Dẫn Hồn Đăng",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/dang.md"
+ },
+ {
+  "file": "phap-bao/hoa-quyen.png",
+  "ten": "Thuỷ Mặc Hoạ Quyển",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/hoa-quyen.md"
+ },
+ {
+  "file": "phap-bao/chung.png",
+  "ten": "Thần Chung",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/chung.md"
+ },
+ {
+  "file": "phap-bao/lo.png",
+  "ten": "Đan Hà Lô",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/lo.md"
+ },
+ {
+  "file": "phap-bao/hoan.png",
+  "ten": "Song Ngư Hoàn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/hoan.md"
+ },
+ {
+  "file": "phap-bao/phat.png",
+  "ten": "Bạch Vân Phất",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/phat.md"
+ },
+ {
+  "file": "phap-bao/tinh-ban.png",
+  "ten": "Tinh Bàn",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phap-bao/tinh-ban.md"
+ },
+ {
+  "file": "tran-phap/that-tinh.png",
+  "ten": "Thất Tinh Kiếm Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/that-tinh.md"
+ },
+ {
+  "file": "tran-phap/tu-tuong.png",
+  "ten": "Tứ Tượng Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/tu-tuong.md"
+ },
+ {
+  "file": "tran-phap/ngu-hanh.png",
+  "ten": "Ngũ Hành Luân",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/ngu-hanh.md"
+ },
+ {
+  "file": "tran-phap/me-tung.png",
+  "ten": "Mê Tung Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/me-tung.md"
+ },
+ {
+  "file": "tran-phap/tu-linh.png",
+  "ten": "Tụ Linh Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/tu-linh.md"
+ },
+ {
+  "file": "tran-phap/huyen-bang.png",
+  "ten": "Huyền Băng Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/huyen-bang.md"
+ },
+ {
+  "file": "tran-phap/van-moc.png",
+  "ten": "Vạn Mộc Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/van-moc.md"
+ },
+ {
+  "file": "tran-phap/ho-son.png",
+  "ten": "Hộ Sơn Đại Trận",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/tran-phap/ho-son.md"
+ },
+ {
+  "file": "phu-chu/dinh-than.png",
+  "ten": "Định Thân Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/dinh-than.md"
+ },
+ {
+  "file": "phu-chu/kim-giap.png",
+  "ten": "Kim Giáp Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/kim-giap.md"
+ },
+ {
+  "file": "phu-chu/than-toc.png",
+  "ten": "Thần Tốc Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/than-toc.md"
+ },
+ {
+  "file": "phu-chu/the-than.png",
+  "ten": "Thế Thân Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/the-than.md"
+ },
+ {
+  "file": "phu-chu/trieu-vu.png",
+  "ten": "Triệu Vũ Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/trieu-vu.md"
+ },
+ {
+  "file": "phu-chu/thien-dang.png",
+  "ten": "Thiên Đăng Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/thien-dang.md"
+ },
+ {
+  "file": "phu-chu/pha-giap.png",
+  "ten": "Phá Giáp Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/pha-giap.md"
+ },
+ {
+  "file": "phu-chu/thanh-tam.png",
+  "ten": "Thanh Tâm Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/thanh-tam.md"
+ },
+ {
+  "file": "phu-chu/hoi-quang.png",
+  "ten": "Hồi Quang Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/hoi-quang.md"
+ },
+ {
+  "file": "phu-chu/chieu-tai.png",
+  "ten": "Chiêu Tài Phù",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/phu-chu/chieu-tai.md"
+ },
+ {
+  "file": "bi-tich/doc-kiem.png",
+  "ten": "Độc Kiếm Kinh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/doc-kiem.md"
+ },
+ {
+  "file": "bi-tich/van-anh.png",
+  "ten": "Vạn Ảnh Kinh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/van-anh.md"
+ },
+ {
+  "file": "bi-tich/tang-tuc.png",
+  "ten": "Tàng Tức Quyết",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/tang-tuc.md"
+ },
+ {
+  "file": "bi-tich/loi-tam.png",
+  "ten": "Lôi Tâm Quyết",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/loi-tam.md"
+ },
+ {
+  "file": "bi-tich/han-nguyet.png",
+  "ten": "Hàn Nguyệt Lục",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/han-nguyet.md"
+ },
+ {
+  "file": "bi-tich/tran-dao.png",
+  "ten": "Trận Đạo Sơ Giải",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/tran-dao.md"
+ },
+ {
+  "file": "bi-tich/ngu-thu.png",
+  "ten": "Ngự Thú Thiên",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/ngu-thu.md"
+ },
+ {
+  "file": "bi-tich/dan-tam.png",
+  "ten": "Đan Tâm Lục",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/bi-tich/dan-tam.md"
+ },
+ {
+  "file": "linh-sung/bach-trach.png",
+  "ten": "Bạch Trạch",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/bach-trach.md"
+ },
+ {
+  "file": "linh-sung/cuu-vi.png",
+  "ten": "Cửu Vĩ",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/cuu-vi.md"
+ },
+ {
+  "file": "linh-sung/hoan.png",
+  "ten": "Hoan",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/hoan.md"
+ },
+ {
+  "file": "linh-sung/de-giang.png",
+  "ten": "Đế Giang",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/de-giang.md"
+ },
+ {
+  "file": "linh-sung/duong-khang.png",
+  "ten": "Đương Khang",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/duong-khang.md"
+ },
+ {
+  "file": "linh-sung/hoa-dau.png",
+  "ten": "Hoạ Đẩu",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/hoa-dau.md"
+ },
+ {
+  "file": "linh-sung/trung-minh.png",
+  "ten": "Trùng Minh Điểu",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/trung-minh.md"
+ },
+ {
+  "file": "linh-sung/ty-huu.png",
+  "ten": "Tỳ Hưu",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/ty-huu.md"
+ },
+ {
+  "file": "linh-sung/huyen-quy.png",
+  "ten": "Tiểu Huyền Quy",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/huyen-quy.md"
+ },
+ {
+  "file": "linh-sung/chi-hac.png",
+  "ten": "Chỉ Hạc",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/chi-hac.md"
+ },
+ {
+  "file": "linh-sung/van-tho.png",
+  "ten": "Vân Thỏ",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/van-tho.md"
+ },
+ {
+  "file": "linh-sung/kiem-linh.png",
+  "ten": "Kiếm Linh",
+  "dot": 4,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/linh-sung/kiem-linh.md"
+ },
+ {
+  "file": "quai/lang.png",
+  "ten": "Yêu Lang",
+  "dot": 1,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/lang.md"
+ },
+ {
+  "file": "quai/buc.png",
+  "ten": "Ảnh Bức",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/buc.md"
+ },
+ {
+  "file": "quai/thach.png",
+  "ten": "Thạch Quái",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/thach.md"
+ },
+ {
+  "file": "quai/vuong.png",
+  "ten": "Hắc Lân Yêu Vương (trùm chương 1)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/vuong.md"
+ },
+ {
+  "file": "quai/tieu.png",
+  "ten": "Sơn Tiêu",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/tieu.md"
+ },
+ {
+  "file": "quai/tre.png",
+  "ten": "Hào Trệ",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/tre.md"
+ },
+ {
+  "file": "quai/tuong.png",
+  "ten": "Thạch Tướng (trùm nhỏ)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/tuong.md"
+ },
+ {
+  "file": "quai/ngu.png",
+  "ten": "Văn Dao Ngư",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/ngu.md"
+ },
+ {
+  "file": "quai/ong.png",
+  "ten": "Khâm Nguyên",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/ong.md"
+ },
+ {
+  "file": "quai/dieu.png",
+  "ten": "Cổ Điêu",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/dieu.md"
+ },
+ {
+  "file": "quai/quy.png",
+  "ten": "Quỳ Ngưu",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/quy.md"
+ },
+ {
+  "file": "quai/liem.png",
+  "ten": "Phi Liêm (trùm nhỏ)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/liem.md"
+ },
+ {
+  "file": "quai/xa9.png",
+  "ten": "Quỷ Xa Yêu Vương (trùm chương 2)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/xa9.md"
+ },
+ {
+  "file": "quai/mi.png",
+  "ten": "Si Mị",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/mi.md"
+ },
+ {
+  "file": "quai/cau.png",
+  "ten": "Câu Xà",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/cau.md"
+ },
+ {
+  "file": "quai/khoi.png",
+  "ten": "Chỉ Khôi",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/khoi.md"
+ },
+ {
+  "file": "quai/tranh.png",
+  "ten": "Trành Quỷ",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/tranh.md"
+ },
+ {
+  "file": "quai/ba.png",
+  "ten": "Ba Xà (trùm nhỏ)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/ba.md"
+ },
+ {
+  "file": "quai/ky.png",
+  "ten": "Cùng Kỳ (trùm chương 3)",
+  "dot": 3,
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent": true,
+  "final": [
+   512,
+   512
+  ],
+  "request": "yeu-cau/quai/ky.md"
+ },
+ {
+  "file": "quai-mau/lang.png",
+  "ten": "Yêu Lang, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/lang.md"
+ },
+ {
+  "file": "quai-mau/buc.png",
+  "ten": "Ảnh Bức, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/buc.md"
+ },
+ {
+  "file": "quai-mau/thach.png",
+  "ten": "Thạch Quái, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/thach.md"
+ },
+ {
+  "file": "quai-mau/vuong.png",
+  "ten": "Hắc Lân Yêu Vương (trùm chương 1), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/vuong.md"
+ },
+ {
+  "file": "quai-mau/tieu.png",
+  "ten": "Sơn Tiêu, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/tieu.md"
+ },
+ {
+  "file": "quai-mau/tre.png",
+  "ten": "Hào Trệ, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/tre.md"
+ },
+ {
+  "file": "quai-mau/tuong.png",
+  "ten": "Thạch Tướng (trùm nhỏ), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/tuong.md"
+ },
+ {
+  "file": "quai-mau/ngu.png",
+  "ten": "Văn Dao Ngư, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/ngu.md"
+ },
+ {
+  "file": "quai-mau/ong.png",
+  "ten": "Khâm Nguyên, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/ong.md"
+ },
+ {
+  "file": "quai-mau/dieu.png",
+  "ten": "Cổ Điêu, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/dieu.md"
+ },
+ {
+  "file": "quai-mau/quy.png",
+  "ten": "Quỳ Ngưu, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/quy.md"
+ },
+ {
+  "file": "quai-mau/liem.png",
+  "ten": "Phi Liêm (trùm nhỏ), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/liem.md"
+ },
+ {
+  "file": "quai-mau/xa9.png",
+  "ten": "Quỷ Xa Yêu Vương (trùm chương 2), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/xa9.md"
+ },
+ {
+  "file": "quai-mau/mi.png",
+  "ten": "Si Mị, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/mi.md"
+ },
+ {
+  "file": "quai-mau/cau.png",
+  "ten": "Câu Xà, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/cau.md"
+ },
+ {
+  "file": "quai-mau/khoi.png",
+  "ten": "Chỉ Khôi, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/khoi.md"
+ },
+ {
+  "file": "quai-mau/tranh.png",
+  "ten": "Trành Quỷ, ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/tranh.md"
+ },
+ {
+  "file": "quai-mau/ba.png",
+  "ten": "Ba Xà (trùm nhỏ), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/ba.md"
+ },
+ {
+  "file": "quai-mau/ky.png",
+  "ten": "Cùng Kỳ (trùm chương 3), ba mặt",
+  "dot": 3,
+  "size": [
+   1536,
+   1024
+  ],
+  "transparent": false,
+  "final": 0,
+  "request": "yeu-cau/quai-mau/ky.md"
+ },
+ {
+  "file": "chan-dung/van-ban-than.png",
+  "ten": "Vân Kiếm, nửa người",
+  "dot": 1,
+  "size": [
+   1024,
+   1536
+  ],
+  "transparent": true,
+  "final": [
+   800,
+   1200
+  ],
+  "request": "yeu-cau/chan-dung/van-ban-than.md"
+ },
+ {
+  "file": "chan-dung/lan-ban-than.png",
+  "ten": "Nguyệt Lan, nửa người",
+  "dot": 2,
+  "size": [
+   1024,
+   1536
+  ],
+  "transparent": true,
+  "final": [
+   800,
+   1200
+  ],
+  "request": "yeu-cau/chan-dung/lan-ban-than.md"
+ },
+ {
+  "file": "chan-dung/van-toan-than.png",
+  "ten": "Vân Kiếm, đạp kiếm",
+  "dot": 2,
+  "size": [
+   1024,
+   1536
+  ],
+  "transparent": true,
+  "final": [
+   800,
+   1200
+  ],
+  "request": "yeu-cau/chan-dung/van-toan-than.md"
+ },
+ {
+  "file": "chan-dung/lan-toan-than.png",
+  "ten": "Nguyệt Lan, đạp kiếm",
+  "dot": 2,
+  "size": [
+   1024,
+   1536
+  ],
+  "transparent": true,
+  "final": [
+   800,
+   1200
+  ],
+  "request": "yeu-cau/chan-dung/lan-toan-than.md"
+ },
+ {
+  "file": "nen/trang-chu.png",
+  "ten": "Màn chính",
+  "dot": 2,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/trang-chu.md"
+ },
+ {
+  "file": "nen/tu-luyen.png",
+  "ten": "Phòng tu luyện",
+  "dot": 2,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/tu-luyen.md"
+ },
+ {
+  "file": "nen/trieu-hoi.png",
+  "ten": "Đài triệu hồi",
+  "dot": 4,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/trieu-hoi.md"
+ },
+ {
+  "file": "nen/chuong-1.png",
+  "ten": "Chương 1: Cổng Núi",
+  "dot": 3,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-1.md"
+ },
+ {
+  "file": "nen/chuong-2.png",
+  "ten": "Chương 2: Biển Mây",
+  "dot": 3,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-2.md"
+ },
+ {
+  "file": "nen/chuong-3.png",
+  "ten": "Chương 3: Rừng Trúc",
+  "dot": 3,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-3.md"
+ },
+ {
+  "file": "nen/chuong-4.png",
+  "ten": "Chương 4: Hỏa vực",
+  "dot": 4,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-4.md"
+ },
+ {
+  "file": "nen/chuong-5.png",
+  "ten": "Chương 5: Băng nguyên",
+  "dot": 4,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-5.md"
+ },
+ {
+  "file": "nen/chuong-6.png",
+  "ten": "Chương 6: Ma giới",
+  "dot": 4,
+  "size": [
+   1088,
+   1936
+  ],
+  "transparent": false,
+  "final": [
+   1080,
+   1920
+  ],
+  "request": "yeu-cau/nen/chuong-6.md"
+ }
+]

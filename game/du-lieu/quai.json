@@ -1,0 +1,273 @@
+{
+ "lang": { "hp": 36, "giap": 4, "spd": 2.5, "dmg": 2, "every": 1.1, "r": 0.5, "exp": 1, "coSan": true },
+ "buc": { "hp": 27, "giap": 2, "spd": 3.3, "dmg": 1.5, "every": 1, "r": 0.4, "exp": 1, "fly": 1.5, "coSan": true },
+ "thach": { "hp": 142, "giap": 10, "spd": 1.25, "dmg": 5, "every": 1.6, "r": 0.85, "exp": 3, "heavy": true, "coSan": true },
+ "vuong": {
+  "hp": 8700, "giap": 10,
+  "spd": 1.6,
+  "dmg": 0,
+  "every": 1,
+  "r": 1.9,
+  "exp": 0,
+  "boss": true,
+  "coSan": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     [
+      "lao",
+      "vong",
+      "goi"
+     ]
+    ]
+   ],
+   "goi": "lang"
+  }
+ },
+ "tieu": {
+  "hp": 48, "giap": 3,
+  "spd": 2,
+  "dmg": 2.5,
+  "every": 1,
+  "r": 0.45,
+  "exp": 1,
+  "hanhVi": { "ma": "nhay", "nghi": 0.55, "lao": 0.45, "heSoToc": 3.2 }
+ },
+ "tre": {
+  "hp": 94, "giap": 6,
+  "spd": 1.7,
+  "dmg": 2.5,
+  "every": 2.4,
+  "r": 0.6,
+  "exp": 2,
+  "hanhVi": { "ma": "ban", "dungTai": -9 }
+ },
+ "tuong": {
+  "hp": 1820, "giap": 12,
+  "spd": 0.9,
+  "dmg": 9,
+  "every": 1.6,
+  "r": 1.4,
+  "exp": 0,
+  "heavy": true,
+  "trumNho": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     [
+      "mua"
+     ]
+    ],
+    [
+     0.5,
+     ["mua", "goi"]
+    ]
+   ],
+   "goi": "thach"
+  },
+  "tam": { "hinh": "tuong", "coLon": 1.25 }
+ },
+ "ngu": {
+  "hp": 23, "giap": 2,
+  "spd": 3,
+  "dmg": 1.2,
+  "every": 1,
+  "r": 0.35,
+  "exp": 1,
+  "fly": 1.3
+ },
+ "ong": {
+  "hp": 18, "giap": 0,
+  "spd": 4.2,
+  "dmg": 6,
+  "every": 0,
+  "r": 0.3,
+  "exp": 1,
+  "fly": 1.2,
+  "hanhVi": { "ma": "chich" }
+ },
+ "dieu": {
+  "hp": 119, "giap": 6,
+  "spd": 1.6,
+  "dmg": 4,
+  "every": 1.2,
+  "r": 0.6,
+  "exp": 3,
+  "fly": 2.6,
+  "hanhVi": { "ma": "boNhao", "tai": -12, "bao": 0.9, "heSoToc": 4, "don": 8 }
+ },
+ "quy": {
+  "hp": 182, "giap": 12,
+  "spd": 1.1,
+  "dmg": 7,
+  "every": 3,
+  "r": 0.9,
+  "exp": 4,
+  "heavy": true,
+  "hanhVi": { "ma": "ban", "dungTai": -7 }
+ },
+ "liem": {
+  "hp": 5120, "giap": 8,
+  "spd": 1.2,
+  "dmg": 0,
+  "every": 1,
+  "r": 1.5,
+  "exp": 0,
+  "fly": 2,
+  "trumNho": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     ["mua", "goi"]
+    ],
+    [
+     0.5,
+     [
+      "mua",
+      "goi",
+      "lao"
+     ]
+    ]
+   ],
+   "goi": "ngu"
+  }
+ },
+ "xa9": {
+  "hp": 15400, "giap": 12,
+  "spd": 1.4,
+  "dmg": 0,
+  "every": 1,
+  "r": 2.1,
+  "exp": 0,
+  "fly": 2.2,
+  "boss": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     [
+      "mua"
+     ]
+    ],
+    [
+     0.66,
+     ["vong", "goi"]
+    ],
+    [
+     0.33,
+     ["lao", "mua"]
+    ]
+   ],
+   "goi": "dieu"
+  }
+ },
+ "mi": {
+  "hp": 40, "giap": 4,
+  "spd": 2.6,
+  "dmg": 2.5,
+  "every": 1,
+  "r": 0.45,
+  "exp": 1,
+  "hanhVi": { "ma": "an", "hienTai": -8 }
+ },
+ "cau": {
+  "hp": 102, "giap": 6,
+  "spd": 1.9,
+  "dmg": 4,
+  "every": 1.3,
+  "r": 0.6,
+  "exp": 2,
+  "hanhVi": { "ma": "donTho", "troiTu": -12, "troiDen": -6, "bao": 1 }
+ },
+ "tranh": {
+  "hp": 148, "giap": 3,
+  "spd": 1.3,
+  "dmg": 2,
+  "every": 1.4,
+  "r": 0.55,
+  "exp": 3,
+  "fly": 0.6,
+  "hanhVi": { "ma": "che", "r": 3 }
+ },
+ "khoi": {
+  "hp": 48, "giap": 8,
+  "spd": 2,
+  "dmg": 3,
+  "every": 1.2,
+  "r": 0.5,
+  "exp": 2,
+  "hanhVi": { "ma": "bua", "chanDon": 2 }
+ },
+ "ba": {
+  "hp": 7280, "giap": 12,
+  "spd": 1,
+  "dmg": 10,
+  "every": 1.8,
+  "r": 1.6,
+  "exp": 0,
+  "heavy": true,
+  "trumNho": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     ["lao", "goi"]
+    ],
+    [
+     0.4,
+     [
+      "donTho",
+      "lao",
+      "goi"
+     ]
+    ]
+   ],
+   "goi": "cau"
+  }
+ },
+ "ky": {
+  "hp": 22100, "giap": 14,
+  "spd": 1.7,
+  "dmg": 0,
+  "every": 1,
+  "r": 2,
+  "exp": 0,
+  "boss": true,
+  "hanhVi": {
+   "ma": "trum",
+   "giaiDoan": [
+    [
+     1,
+     [
+      "lao"
+     ]
+    ],
+    [
+     0.66,
+     [
+      "lao",
+      "goi",
+      "mua"
+     ]
+    ],
+    [
+     0.33,
+     [
+      "lao",
+      "goi",
+      "vong"
+     ]
+    ]
+   ],
+   "goi": "tranh"
+  }
+ }
+}

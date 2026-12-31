@@ -1,0 +1,3 @@
+# Tệp chạy trên Windows giữ nguyên xuống dòng kiểu Windows
+*.bat -text
+*.ps1 -text
